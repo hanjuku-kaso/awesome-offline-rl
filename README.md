@@ -2233,6 +2233,8 @@ For any questions, feel free to contact: hk844@cornell.edu
   - Marlesson R. O. Santana, Luckeciano C. Melo, Fernando H. F. Camargo, Bruno Brandão, Anderson Soares, Renan M. Oliveira, and Sandor Caetano.
 - [A Reinforcement Learning-based Volt-VAR Control Dataset](https://github.com/yg-smile/RL_VVC_dataset) [[paper](https://arxiv.org/abs/2204.09500)]
   - Yuanqi Gao and Nanpeng Yu.
+- [Woulda-Coulda: a CPU-only replay and off-policy evaluation harness with recorded lineage](https://github.com/Archerkattri/woulda-coulda)
+  - Krishi Attri.
 
 ## Blog/Podcast
 ### Blog
